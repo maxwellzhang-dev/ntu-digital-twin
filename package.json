@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "postinstall": "node -e \"require('fs').copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/maplibre-gl-worker.mjs')\""
+    "postinstall": "node -e \"require('fs').copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/maplibre-gl-worker.mjs')\"",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@deck.gl/core": "^9.4.0",
@@ -20,7 +21,7 @@
     "dotenv": "^18.0.8",
     "lucide-react": "^1.59.0",
     "maplibre-gl": "^6.14.0",
-    "next": "16.4.2",
+    "next": "^16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "three": "^0.186.1"
